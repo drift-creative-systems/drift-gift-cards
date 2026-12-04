@@ -5,6 +5,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Fixed
+- The copyright year in the admin footer is a range once the year changes: 2026 now, 2026–2027 from next year.
+
 ## [1.0.0] - 2026-11-02
 
 Rebranded as **Drift: Gift Cards** by Drift Creative Systems, as a clean fork. Features are the same apart from the two additions noted below. Every stored name is new too, so this plugin doesn't read data written by the 1.x plugin it was forked from (it's a separate product). Entries below 1.0.0 are from that plugin.
